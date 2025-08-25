@@ -8,7 +8,7 @@ repository = "https://thunderstore.io"
 namespace = "Boxofbiscuits97"
 name = "HudHider"
 description = "Toggles the HUD when a configurable key is pressed."
-websiteUrl = "" # TODO: Add a link to your mod repository here (optional)
+websiteUrl = "https://github.com/Boxofbiscuits97/PEAK-HudHider"
 containsNsfwContent = false
 
 [package.dependencies]
